@@ -15,10 +15,7 @@ I build tools that keep AI coding agents honest, and other things I needed and c
 
 All four are free and under the MIT license.
 
-I also build and run two apps:
-
-- **[Scrollwork](https://scrollwork.app):** the whole Bible on one canvas you scroll and zoom, from an era down to a single Hebrew or Greek word.
-- **[Bighound](https://bighound.app):** a free, invitation-only tool that finds your household's details on data-broker sites and shows you how to get them removed.
+I also build and run **[Scrollwork](https://scrollwork.app)**: the whole Bible on one canvas you scroll and zoom, from an era down to a single Hebrew or Greek word.
 
 ## My personal work and my work at Agile Rising
 

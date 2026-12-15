@@ -1,0 +1,2 @@
+# The check run before every push: every link on the profile page works.
+./check_links.sh

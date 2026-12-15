@@ -2,7 +2,7 @@
 
 Recovering software developer. AI product designer and engineer. Maker. Industrial tool designer. Coach, executive and entrepreneur. Father and husband.
 
-I build tools that keep AI coding agents honest, and other things I needed and couldn't find. I have more than thirty years in software, IT and product, and I live in Phoenix, Arizona.
+I build tools that keep AI coding agents honest, and other things I needed and couldn't find. I have more than thirty years in software, IT and product experience, and I live in Phoenix, Arizona.
 
 ## Projects
 

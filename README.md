@@ -4,9 +4,9 @@ Recovering software developer. AI product designer and engineer. Maker. Industri
 
 I build tools that keep AI coding agents honest, and other things I needed and couldn't find. I have more than thirty years in software, IT and product experience, and I live in Phoenix, Arizona.
 
-## Projects
+## Products
 
-| Project | What it does |
+| Product | What it does |
 | --- | --- |
 | [maintainability-agent](https://github.com/marshallguillory86/maintainability-agent) | Audits code for maintainability, offline and with no AI in the analysis, then gives your coding agent a work order with a fixed scope |
 | [secure-code-agent](https://github.com/marshallguillory86/secure-code-agent) | The same idea for security, anchored to NIST SSDF, OWASP ASVS and the CWE Top 25 |
